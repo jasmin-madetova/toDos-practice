@@ -1,0 +1,10 @@
+{
+  "todos": [
+    {
+      "title": "glyi",
+      "completed": true,
+      "id": "tVPe8Y6NE6U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
